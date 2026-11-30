@@ -1,9 +1,5 @@
 name: Build
 on:
-  push:
-    paths-ignore:
-      - 'reference/**'
-  pull_request:
   workflow_dispatch:
 jobs:
   build:
